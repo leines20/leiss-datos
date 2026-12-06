@@ -1,0 +1,35 @@
+name: Actualizar productos desde Depop
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"   # cada 2 horas
+  workflow_dispatch: {}        # botón "Run workflow" para actualizar al instante
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Instalar lector de Depop
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Leer Depop y guardar cambios
+        run: |
+          git config user.name "leiss-bot"
+          git config user.email "leiss-bot@users.noreply.github.com"
+          node scripts/sync-local.mjs
