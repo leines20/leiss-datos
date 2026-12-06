@@ -12,7 +12,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const SHOP = process.env.DEPOP_SHOP || 'leissboutique';
-const ACTOR = process.env.APIFY_ACTOR || 'bovi~depop-scraper';
+const ACTOR = process.env.APIFY_ACTOR || 'abotapi~depop-scraper';
 const TOKEN = process.env.APIFY_TOKEN || '';
 const FILE = new URL('../products.json', import.meta.url);
 const FORCE = process.env.FORCE === '1';
@@ -25,12 +25,13 @@ async function fetchFromApify() {
   if (!TOKEN) throw new Error('Falta APIFY_TOKEN');
   const url = `https://api.apify.com/v2/acts/${ACTOR}/run-sync-get-dataset-items?timeout=280&clean=true`;
   const input = {
-    sellerUsernames: [SHOP],   // bovi~depop-scraper
-    shopUsernames: [SHOP],     // otros actores usan este nombre
-    maxResults: 0,
-    maxItems: 500,
-    includeSold: false,
-    includeSellerInfo: false,
+    mode: 'url',
+    urls: [`https://www.depop.com/${SHOP}/`],
+    maxPages: 0,          // recorre toda la tienda
+    maxListings: 0,       // sin límite de artículos
+    fetchDetails: false,  // no hace falta (más barato)
+    country: 'us',
+    proxy: { useApifyProxy: true },
   };
   const res = await fetch(url, {
     method: 'POST',
@@ -60,7 +61,8 @@ function priceOf(r) {
 function imgOf(r) {
   const pics = first(r.photos, r.pictures, r.images, r.imageUrls) || [];
   const p0 = Array.isArray(pics) ? pics[0] : null;
-  let u = first(r.image_url, r.main_photo, r.mainPhoto, r.imageUrl, r.image, typeof p0 === 'string' ? p0 : p0?.url) || '';
+  const asUrl = (v) => (typeof v === 'string' ? v : v && (v.url || v.src || (v.formats && (v.formats.P1?.url || v.formats.P0?.url))));
+  let u = first(r.image_url, asUrl(r.mainPicture), r.main_photo, r.mainPhoto, r.imageUrl, r.image, asUrl(p0)) || '';
   // usar la versión de 640px (más liviana) si es una foto de Depop
   u = String(u).replace(/\/P(0|8|7)\.jpg$/, '/P1.jpg');
   return /^https:\/\/media-photos\.depop\.com\//.test(u) ? u : '';
@@ -74,7 +76,7 @@ function titleOf(r) {
 }
 
 function isSold(r) {
-  return r.sold === true || r.isSold === true || /sold/i.test(String(r.status || ''));
+  return r.sold === true || r.isSold === true || /^sold$|_sold|sold_/i.test(String(r.status || ''));
 }
 
 function catOf(text) {
