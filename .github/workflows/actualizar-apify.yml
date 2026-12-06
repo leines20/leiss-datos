@@ -1,0 +1,41 @@
+name: Actualizar productos (Apify)
+
+on:
+  schedule:
+    - cron: "17 13,1 * * *"   # 2 veces al día: 7:17 a.m. y 7:17 p.m. (hora de Alabama)
+  workflow_dispatch: {}          # botón "Run workflow" para actualizar al instante
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Leer Depop con Apify
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: node scripts/sync-depop.mjs
+
+      - name: Guardar cambios
+        run: |
+          if git diff --quiet -- products.json; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "leiss-bot"
+          git config user.email "leiss-bot@users.noreply.github.com"
+          git add products.json
+          git commit -m "Actualiza productos desde Depop"
+          git push
