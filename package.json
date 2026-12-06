@@ -1,0 +1,12 @@
+{
+  "name": "leiss-datos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-local.mjs",
+    "sync:test": "node scripts/sync-local.mjs --no-push"
+  },
+  "dependencies": {
+    "playwright": "1.48.2"
+  }
+}
