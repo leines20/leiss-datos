@@ -2,7 +2,7 @@ name: Actualizar productos (Apify)
 
 on:
   schedule:
-    - cron: "17 13 * * *"   # 1 vez al día: 7:17 a.m. (hora de Alabama) ~ $0.09 por revisión
+    - cron: "17 13 */2 * *" # día por medio (días impares del mes): 7:17 a.m. hora de Alabama ~ $0.09 por revisión
   workflow_dispatch: {}        # botón "Run workflow" para actualizar al instante
 
 permissions:
