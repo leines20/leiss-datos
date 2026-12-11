@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-07T00:25:02.199Z",
+ "updated": "2026-12-11T15:01:08.326Z",
  "shop": "leissboutique",
  "products": [
+  {
+   "url": "https://www.depop.com/products/leissbouti1ue-love-assembly-olive-green-jacket-3f73/",
+   "title": "Love Assembly olive green jacket with hood and belt",
+   "price": 15,
+   "cat": "outer",
+   "img": "https://media-photos.depop.com/r1/463957271/5363928447_e4c0bb7b6d9c4a3985306cca7dc76394/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissboutiqug-free-assembly-blue-floral-print-fc1f/",
+   "title": "Free Assembly blue floral print barrel jeans size available 0. 6. 8. 10. 12",
+   "price": 10,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5448572594_cf9ad775f1f143ab900ac970979c0b1c/P1.jpg",
+   "isNew": false
+  },
   {
    "url": "https://www.depop.com/products/leissboutqque-pink-god-is-love-graphic-2e55/",
    "title": "Pink “God Is Love” graphic sweatsuit set with a cropped crewneck sweatshirt…",
@@ -123,16 +139,6 @@
    "isNew": false
   },
   {
-   "url": "https://www.depop.com/products/lei6sboutique-no-boundaries-blue-west-coast-f280/",
-   "title": "No Boundaries blue “West Coast LA” graphic sweatsuit with white lettering,…",
-   "es": "Conjunto azul No Boundaries \"West Coast LA\"",
-   "en": "No Boundaries blue \"West Coast LA\" set",
-   "price": 5,
-   "cat": "sets",
-   "img": "img/p13.webp",
-   "isNew": false
-  },
-  {
    "url": "https://www.depop.com/products/leissboueique-olivaceous-black-gray-snake-6398/",
    "title": "Olivaceous black & gray snake print A-line mini skirt in a S",
    "es": "Falda Olivaceous estampado de serpiente",
@@ -143,16 +149,6 @@
    "isNew": false
   },
   {
-   "url": "https://www.depop.com/products/leissboutiqu6-black-guess-hooded-zip-up-puffer-e552/",
-   "title": "Black Guess hooded zip-up puffer jacket with white stripes on the cuffs and hem",
-   "es": "Chaqueta puffer negra Guess con capucha",
-   "en": "Black Guess hooded zip-up puffer",
-   "price": 15,
-   "cat": "outer",
-   "img": "img/p15.webp",
-   "isNew": false
-  },
-  {
    "url": "https://www.depop.com/products/leissbouhique-red-green-and-black-plaid-b389/",
    "title": "Red, green, and black plaid two-piece pajama set with a mock neck and long…",
    "es": "Conjunto de felpa a cuadros rojo y verde con short",
@@ -160,16 +156,6 @@
    "price": 8,
    "cat": "sets",
    "img": "img/p16.webp",
-   "isNew": false
-  },
-  {
-   "url": "https://www.depop.com/products/leissbortique-free-assembly-blue-floral-print-6f81/",
-   "title": "Free Assembly blue floral print barrel jeans with silver studs Available in…",
-   "es": "Jeans Free Assembly azul con estampado floral",
-   "en": "Free Assembly blue floral print jeans",
-   "price": 10,
-   "cat": "bottoms",
-   "img": "img/p17.webp",
    "isNew": false
   },
   {
@@ -241,6 +227,14 @@
    "cat": "tops",
    "img": "img/p24.webp",
    "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissboutiqoe-love-assembly-olive-green-jacket-780d/",
+   "title": "Love Assembly olive green jacket with hood, brand new with tags",
+   "price": 15,
+   "cat": "outer",
+   "img": "https://media-photos.depop.com/r1/463957271/5363933076_17be08f7c30f48fd9ba02358e03b740a/P1.jpg",
+   "isNew": true
   }
  ]
 }
