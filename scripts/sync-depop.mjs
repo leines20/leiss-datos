@@ -12,7 +12,9 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const SHOP = process.env.DEPOP_SHOP || 'leissboutique';
-const ACTOR = process.env.APIFY_ACTOR || 'abotapi~depop-scraper';
+// lukass~depop-scraper recorre TODA la tienda (100 artículos por página).
+// (abotapi~depop-scraper solo devolvía la primera página: 24 artículos).
+const ACTOR = process.env.APIFY_ACTOR || 'lukass~depop-scraper';
 const TOKEN = process.env.APIFY_TOKEN || '';
 const FILE = new URL('../products.json', import.meta.url);
 const FORCE = process.env.FORCE === '1';
@@ -23,16 +25,30 @@ const FROM = fromIdx > -1 ? process.argv[fromIdx + 1] : null;
 // ---------- 1. Traer los artículos de Depop vía Apify ----------
 async function fetchFromApify() {
   if (!TOKEN) throw new Error('Falta APIFY_TOKEN');
-  const url = `https://api.apify.com/v2/acts/${ACTOR}/run-sync-get-dataset-items?timeout=280&clean=true`;
-  const input = {
-    mode: 'url',
-    urls: [`https://www.depop.com/${SHOP}/`],
-    maxPages: 0,          // recorre toda la tienda
-    maxListings: 0,       // sin límite de artículos
-    fetchDetails: false,  // no hace falta (más barato)
-    country: 'us',
-    proxy: { useApifyProxy: true },
-  };
+  // maxTotalChargeUsd: tope de gasto por revisión (protege los $5 gratis del mes)
+  const url = `https://api.apify.com/v2/acts/${ACTOR}/run-sync-get-dataset-items?timeout=280&clean=true&maxTotalChargeUsd=0.6`;
+  const input = ACTOR.startsWith('lukass')
+    ? {
+        sellers: [SHOP],
+        country: 'us',
+        fetchDetails: false,        // más barato; no hace falta
+        includeSellerDetails: false,
+        includeSellerReviews: false,
+        includeSoldItems: false,    // solo lo que está a la venta
+        monitoringMode: false,
+        maxItems: 1000,
+        maxPagesPerSource: 20,      // hasta 2000 artículos
+        proxy: { useApifyProxy: true },
+      }
+    : {
+        mode: 'url',
+        urls: [`https://www.depop.com/${SHOP}/`],
+        maxPages: 0,
+        maxListings: 0,
+        fetchDetails: false,
+        country: 'us',
+        proxy: { useApifyProxy: true },
+      };
   const res = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${TOKEN}` },
@@ -52,7 +68,7 @@ const cleanUrl = (u) => {
 const key = (u) => cleanUrl(u).toLowerCase();
 
 function priceOf(r) {
-  const p = first(r.price?.priceAmount, r.price?.amount, r.priceAmount, r.price_amount, r.price);
+  const p = first(r.priceAmount, r.price?.priceAmount, r.price?.amount, r.priceAmount, r.price_amount, r.price);
   if (typeof p === 'number') return p;
   const n = parseFloat(String(p ?? '').replace(/[^0-9.]/g, ''));
   return Number.isFinite(n) ? n : 0;
@@ -69,7 +85,7 @@ function imgOf(r) {
 }
 
 function titleOf(r) {
-  let t = first(r.title, r.name, String(r.description || '').split('\n')[0]) || '';
+  let t = first(r.itemName, r.title, r.name, String(r.description || '').split('\n')[0]) || '';
   t = String(t).replace(/#[\p{L}\p{N}_]+/gu, '').replace(/\s+/g, ' ').trim();
   if (t.length > 80) t = t.slice(0, 77).replace(/\s+\S*$/, '') + '…';
   return t;
@@ -92,7 +108,7 @@ function newOf(text) {
 }
 
 function normalize(r) {
-  const url = cleanUrl(first(r.url, r.link, r.productUrl, r.product_url, r.slug ? `https://www.depop.com/products/${r.slug}/` : ''));
+  const url = cleanUrl(first(r.itemUrl, r.url, r.link, r.productUrl, r.product_url, r.slug ? `https://www.depop.com/products/${r.slug}/` : ''));
   if (!url || !/\/products\//.test(url)) return null;
   const title = titleOf(r);
   const text = [title, r.description, r.category, r.categoryName].filter(Boolean).join(' ');
