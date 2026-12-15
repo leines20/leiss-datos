@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:13:02.642Z",
+ "updated": "2026-12-15T15:05:47.503Z",
  "shop": "leissboutique",
  "products": [
   {
@@ -8,14 +8,6 @@
    "price": 10,
    "cat": "bottoms",
    "img": "https://media-photos.depop.com/r1/463957271/5448572594_cf9ad775f1f143ab900ac970979c0b1c/P1.jpg",
-   "isNew": false
-  },
-  {
-   "url": "https://www.depop.com/products/leissbouti1ue-love-assembly-olive-green-jacket-3f73/",
-   "title": "Love Assembly olive green jacket with hood and belt",
-   "price": 15,
-   "cat": "outer",
-   "img": "https://media-photos.depop.com/r1/463957271/5363928447_e4c0bb7b6d9c4a3985306cca7dc76394/P1.jpg",
    "isNew": false
   },
   {
