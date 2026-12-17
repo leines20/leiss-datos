@@ -1,23 +1,157 @@
 {
- "updated": "2026-12-15T15:05:47.503Z",
+ "updated": "2026-12-17T14:12:07.013Z",
  "shop": "leissboutique",
  "products": [
+  {
+   "url": "https://www.depop.com/products/lbissboutique-wonder-nation-kids-blue-denim-3122/",
+   "title": "Wonder Nation kids’ blue denim cutoff shorts, size 5",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/b1/463957271/5502539932_d0848543bcf4455db917f61e0116ea97/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leiskboutique-purple-leopard-print-two-piece-pajama-1d46/",
+   "title": "Purple leopard print two-piece pajama set with a button-up top and pants",
+   "price": 5,
+   "cat": "sets",
+   "img": "https://media-photos.depop.com/b1/463957271/5502736167_e2df8ca3e26d4f51900196a2095514db/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leixsboutique-girls-onesite-size-l-10-73ed/",
+   "title": "Girl's onesite size L 10 12 totally new",
+   "price": 5,
+   "cat": "tops",
+   "img": "https://media-photos.depop.com/b1/463957271/5502666238_5cf3f99ee33947c4afdd623c88a4d4ff/P1.jpg",
+   "isNew": true
+  },
+  {
+   "url": "https://www.depop.com/products/leixsboutique-wonder-nation-kids-blue-denim-5c1b/",
+   "title": "Wonder Nation kids' blue denim shorts, size 6",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502644966_29b2700385974832aeace6e7dd56f94d/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leis4boutique-wonder-nation-blue-denim-shorts-9610/",
+   "title": "Wonder Nation blue denim shorts, size 10",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502634095_2b0fbdbea3f14dbdae68d536a8d8b307/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissbouti3ue-aeropostale-blue-denim-cutoff-shorts-b418/",
+   "title": "Aeropostale blue denim cutoff shorts with an adjustable waist, size 16",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502618054_731b5c1459744affb2633ff63570789a/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissbousique-blue-denim-shorts-size-14-93e6/",
+   "title": "Blue denim shorts, size 14",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502600376_71da03e69d434664b99af2ecef75bc3a/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/l8issboutique-wonder-nation-girls-blue-denim-5b60/",
+   "title": "Wonder Nation girls’ blue denim cutoff shorts, size 8",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502590666_0e04331756c541049f17a9370201d03d/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissboutiqup-wonder-nation-blue-denim-shorts-95ff/",
+   "title": "Wonder Nation blue denim shorts size 18 kids",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502579565_4f54d88997774978ab2326cd73b32392/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leiss5outique-lee-wonder-nation-blue-denim-61dd/",
+   "title": "Lee Wonder Nation blue denim cutoff shorts with a button fly, size M",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502563679_332766e131a041cebb901a45add00647/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissbsutique-wonder-nation-kids-blue-denim-e5ad/",
+   "title": "Wonder Nation kids’ blue denim shorts with a button fly, size 12",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502556897_210fb0db5715443fbf42f6f58f0b8980/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissboudique-wonder-nation-girls-blue-denim-937f/",
+   "title": "Wonder Nation girls’ blue denim button-front shorts, size 18 size 18 kids",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502546676_ea19f796221b4666a5f70f8717ffc9be/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leisyboutique-wonder-nation-girls-blue-denim-9815/",
+   "title": "Wonder Nation girls’ blue denim shorts, size 6",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502524375_73b586da258c4e6fa5ff823b167a3971/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leilsboutique-wonder-nation-kids-blue-denim-7f2f/",
+   "title": "Wonder Nation kids’ blue denim shorts with a button fly, size 10",
+   "price": 5,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502515243_1dfdb0e490ae4c10afb2fbca62fa06e4/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissboupique-scoop-blue-denim-bermuda-shorts-6193/",
+   "title": "Scoop blue denim Bermuda shorts with a pleated front, size 10",
+   "price": 10,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502508216_45a2b2ccc7a84e7eb1a9d9f102ee9a9e/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissbout1que-free-assembly-burgundy-short-sleeve-crewneck-6e0a/",
+   "title": "Free Assembly burgundy short-sleeve crewneck sweater with embroidered…",
+   "price": 10,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502487560_3b641c2599c940ada1a8f9fa2b3aa5de/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leissboutidue-free-assembly-olive-green-short-sleeve-6592/",
+   "title": "Free Assembly olive green short-sleeve crewneck sweater with embroidered…",
+   "price": 10,
+   "cat": "bottoms",
+   "img": "https://media-photos.depop.com/r1/463957271/5502471882_8a4743dca19a4cc790a63c79f8d85d77/P1.jpg",
+   "isNew": false
+  },
+  {
+   "url": "https://www.depop.com/products/leis0boutique-free-assembly-green-crewneck-pullover-9e05/",
+   "title": "Free Assembly green crewneck pullover sweater with embroidered bees, size L…",
+   "price": 10,
+   "cat": "tops",
+   "img": "https://media-photos.depop.com/b1/463957271/5502469646_37cc952a63f6471aa0123e978faee759/P1.jpg",
+   "isNew": false
+  },
   {
    "url": "https://www.depop.com/products/leissboutiqug-free-assembly-blue-floral-print-fc1f/",
    "title": "Free Assembly blue floral print barrel jeans size available 0. 2. 6. 8. 10.…",
    "price": 10,
    "cat": "bottoms",
    "img": "https://media-photos.depop.com/r1/463957271/5448572594_cf9ad775f1f143ab900ac970979c0b1c/P1.jpg",
-   "isNew": false
-  },
-  {
-   "url": "https://www.depop.com/products/leissboutqque-pink-god-is-love-graphic-2e55/",
-   "title": "Pink “God Is Love” graphic sweatsuit set with a cropped crewneck sweatshirt…",
-   "es": "Conjunto rosa \"God is Love\"",
-   "en": "Pink \"God is Love\" graphic set",
-   "price": 25,
-   "cat": "sets",
-   "img": "img/p06.webp",
    "isNew": false
   },
   {
@@ -38,26 +172,6 @@
    "price": 8,
    "cat": "tops",
    "img": "img/p02.webp",
-   "isNew": true
-  },
-  {
-   "url": "https://www.depop.com/products/leissboutaque-new-reversible-detachable-collar-three-piece-f6ad/",
-   "title": "New reversible detachable collar three-piece lady's set.",
-   "es": "Conjunto verde de 3 piezas con cuello desmontable",
-   "en": "Green three-piece set with detachable collar",
-   "price": 25,
-   "cat": "sets",
-   "img": "img/p03.webp",
-   "isNew": true
-  },
-  {
-   "url": "https://www.depop.com/products/leissbogtique-new-reversible-detachable-collar-three-piece-6ad6/",
-   "title": "New reversible detachable collar three-piece lady's set",
-   "es": "Conjunto verde de 3 piezas con cuello desmontable (otra talla)",
-   "en": "Green three-piece set with detachable collar (second size)",
-   "price": 25,
-   "cat": "sets",
-   "img": "img/p04.webp",
    "isNew": true
   },
   {
@@ -227,14 +341,6 @@
    "cat": "outer",
    "img": "https://media-photos.depop.com/r1/463957271/5363933076_17be08f7c30f48fd9ba02358e03b740a/P1.jpg",
    "isNew": true
-  },
-  {
-   "url": "https://www.depop.com/products/leisswoutique-love-assembly-olive-green-jacket-314b/",
-   "title": "Love Assembly olive green jacket with hood and belt",
-   "price": 15,
-   "cat": "outer",
-   "img": "https://media-photos.depop.com/r1/463957271/5362843282_dd8c6c21c65c4fd98813cca8ea31ea15/P1.jpg",
-   "isNew": false
   },
   {
    "url": "https://www.depop.com/products/leis2boutique-free-assembly-olive-green-jacket-acc9/",
@@ -834,30 +940,6 @@
    "price": 8,
    "cat": "tops",
    "img": "https://media-photos.depop.com/b1/463957271/5043171076_95afbdd8d5d640fc89c1d96277c60120/P1.jpg",
-   "isNew": false
-  },
-  {
-   "url": "https://www.depop.com/products/leissboutiqu0-white-faith-collarless-blouse-with-b142/",
-   "title": "White Faith collarless blouse with button-up front and tie detail Detachable…",
-   "price": 5,
-   "cat": "tops",
-   "img": "https://media-photos.depop.com/b1/463957271/5043163736_f05b1ae3dcdb481e89288278fb0c83b2/P1.jpg",
-   "isNew": false
-  },
-  {
-   "url": "https://www.depop.com/products/leissboutiqfe-blue-denim-collar-with-embroidered-6251/",
-   "title": "Blue denim collar with embroidered 'Faith' and floral design Detachable…",
-   "price": 5,
-   "cat": "tops",
-   "img": "https://media-photos.depop.com/b1/463957271/5043146776_fc536bcc240a43edbbdef73b10ea0706/P1.jpg",
-   "isNew": false
-  },
-  {
-   "url": "https://www.depop.com/products/lefssboutique-blue-denim-babydoll-blouse-with-54e1/",
-   "title": "Blue denim babydoll blouse with adjustable straps l Detachable collar to…",
-   "price": 5,
-   "cat": "tops",
-   "img": "https://media-photos.depop.com/b1/463957271/5043131719_9468074b349e4ff4a7ec74f1daef0cca/P1.jpg",
    "isNew": false
   },
   {
