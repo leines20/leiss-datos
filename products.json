@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:54:25.436Z",
+ "updated": "2026-12-21T14:18:26.656Z",
  "shop": "leissboutique",
  "products": [
   {
@@ -182,16 +182,6 @@
    "price": 25,
    "cat": "sets",
    "img": "img/p07.webp",
-   "isNew": false
-  },
-  {
-   "url": "https://www.depop.com/products/leissbontique-pink-faith-graphic-sweat-set-4390/",
-   "title": "Pink Faith graphic sweat set with a crewneck pullover and tapered-leg…",
-   "es": "Conjunto rosa con gráfico \"Faith\"",
-   "en": "Pink \"Faith\" graphic sweat set",
-   "price": 25,
-   "cat": "sets",
-   "img": "img/p08.webp",
    "isNew": false
   },
   {
@@ -858,14 +848,6 @@
    "price": 8,
    "cat": "tops",
    "img": "https://media-photos.depop.com/r1/463957271/5202541613_4b9dc9fb15ff4d12af85ce6d834774c2/P1.jpg",
-   "isNew": false
-  },
-  {
-   "url": "https://www.depop.com/products/leissboutpque-navy-blue-crewneck-sweatshirt-with-326f/",
-   "title": "Navy blue crewneck sweatshirt with two cartoon bears in school uniforms size M",
-   "price": 8,
-   "cat": "tops",
-   "img": "https://media-photos.depop.com/r1/463957271/5202519905_b76b348b60b44be8977ba36f486dfc99/P1.jpg",
    "isNew": false
   },
   {
